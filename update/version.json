@@ -1,8 +1,8 @@
 {
-  "versionCode": 29958454,
-  "versionName": "1.8.30-29958454",
+  "versionCode": 29958622,
+  "versionName": "1.8.31-29958622",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29958289,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "20 colour palettes. Wallpapers (6 built-in or your own picture from the car/USB) with frosted-glass cards: transparency 0-70%, auto darkening, light/dark follows the wallpaper. New 'Showcase' Minimal layout with S/M/L card sizes; long-press the empty area for a quick wallpaper sheet. All in Settings > Wallpaper."
+  "changelog": "Ready-made themes (13: wallpaper + palette + transparency + clock + layout in one tap) and a downloadable wallpaper pack. 6 new clock faces (hands + weather, battery arc, retro LCD, in words, radar, neon); 4 old ones removed; the ':' now blinks instead of showing seconds. Showcase layout: Apps left, Volume right, no Drive card. Removed the 12V/door warnings in Minimal and the EN/VI chip on Home. Smoother glass cards."
 }
