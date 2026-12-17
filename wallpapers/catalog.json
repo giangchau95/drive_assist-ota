@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "wallpapers": [
+  {
+   "id": "watercolor-mountains",
+   "en": "Watercolor mountains",
+   "vi": "Núi màu nước",
+   "file": "watercolor-mountains.webp",
+   "thumb": "watercolor-mountains_t.webp",
+   "bytes": 20886,
+   "light": true
+  },
+  {
+   "id": "pixel-arcade",
+   "en": "Pixel arcade night",
+   "vi": "Tiệm game pixel",
+   "file": "pixel-arcade.webp",
+   "thumb": "pixel-arcade_t.webp",
+   "bytes": 594066,
+   "light": false
+  },
+  {
+   "id": "bamboo-forest",
+   "en": "Bamboo forest",
+   "vi": "Rừng tre",
+   "file": "bamboo-forest.webp",
+   "thumb": "bamboo-forest_t.webp",
+   "bytes": 242846,
+   "light": false
+  },
+  {
+   "id": "snowy-cabin",
+   "en": "Snowy cabin",
+   "vi": "Nhà tuyết",
+   "file": "snowy-cabin.webp",
+   "thumb": "snowy-cabin_t.webp",
+   "bytes": 145394,
+   "light": true
+  },
+  {
+   "id": "kitten",
+   "en": "Peeking kitten",
+   "vi": "Mèo con",
+   "file": "kitten.webp",
+   "thumb": "kitten_t.webp",
+   "bytes": 44928,
+   "light": true
+  },
+  {
+   "id": "living-room",
+   "en": "Cozy living room",
+   "vi": "Phòng khách",
+   "file": "living-room.webp",
+   "thumb": "living-room_t.webp",
+   "bytes": 135158,
+   "light": true
+  },
+  {
+   "id": "white-flowers",
+   "en": "White flowers",
+   "vi": "Hoa trắng",
+   "file": "white-flowers.webp",
+   "thumb": "white-flowers_t.webp",
+   "bytes": 196612,
+   "light": false
+  },
+  {
+   "id": "neon-arcade",
+   "en": "Neon arcade",
+   "vi": "Máy game neon",
+   "file": "neon-arcade.webp",
+   "thumb": "neon-arcade_t.webp",
+   "bytes": 121434,
+   "light": false
+  },
+  {
+   "id": "neon-lines",
+   "en": "Neon lines",
+   "vi": "Vệt neon",
+   "file": "neon-lines.webp",
+   "thumb": "neon-lines_t.webp",
+   "bytes": 68684,
+   "light": false
+  }
+ ]
+}
