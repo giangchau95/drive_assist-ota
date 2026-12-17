@@ -1,8 +1,8 @@
 {
-  "versionCode": 29958099,
-  "versionName": "1.8.28-29958099",
+  "versionCode": 29958391,
+  "versionName": "1.8.29-29958391",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29958289,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Updates now come from a separate release channel (drive_assist-ota). No visible changes."
+  "changelog": "New Settings tab (gear button on the left rail): light/dark mode, 6 colour palettes, 13 clock faces, 24/12-hour and seconds, language; the Home-screen card moved here from the Update tab. Long-press the Home clock for a quick clock/palette picker. Volume card now uses step blocks with -/+ keys."
 }
