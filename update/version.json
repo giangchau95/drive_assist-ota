@@ -1,0 +1,8 @@
+{
+  "versionCode": 29957972,
+  "versionName": "1.8.27-29957972",
+  "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
+  "helperVersionCode": 29911176,
+  "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
+  "changelog": "Tinh Te Home: cards now start at the top and line up with the left side bar; the Full / Tinh Te switch moved into the clock card; removed the \"Auto: D = Minimal, P = Full\" hint line."
+}

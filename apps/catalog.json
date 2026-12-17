@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "apps": [
+    {
+      "package": "vn.vietmap.live",
+      "name": "VietMap Live",
+      "description": "Navigation, speed-camera and traffic alerts",
+      "versionName": "3.4.5",
+      "versionCode": 179414270,
+      "size": 177804500,
+      "sha256": "12066f43e92d0dc18d4b2ce73b60679f093a3287b7a19e3d731dff7915a3c57f",
+      "certSha256": "684cedb49ccaca3e114de682417001b14e9d945d6f73cf05b25ca354d4a8bfee",
+      "apk": "https://github.com/giangchau95/drive_assist-ota/releases/download/apps/vietmap-live-3.4.5.xapk",
+      "icon": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/apps/icons/vn.vietmap.live.png",
+      "format": "xapk"
+    }
+  ]
+}
