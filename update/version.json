@@ -2,7 +2,7 @@
   "versionCode": 29958099,
   "versionName": "1.8.28-29958099",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-  "helperVersionCode": 29911176,
+  "helperVersionCode": 29958289,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
   "changelog": "Updates now come from a separate release channel (drive_assist-ota). No visible changes."
 }
