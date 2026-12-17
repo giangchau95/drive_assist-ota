@@ -26,6 +26,19 @@
       "apk": "https://github.com/giangchau95/drive_assist-ota/releases/download/apps/Waze_Mod_6.0.apk",
       "format": "apk",
       "icon": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/apps/icons/com.waze.png"
+    },
+    {
+      "package": "app.revanced.android.gms",
+      "name": "microG",
+      "description": "Google services replacement (ReVanced GmsCore) for microG apps",
+      "versionName": "7.6.2",
+      "versionCode": 255070343,
+      "size": 113704551,
+      "sha256": "98a720b1cea6e1b507b2de634627be574993c3b92ec13bcaa411346678ea73a6",
+      "certSha256": "0b6c9515afb195fac59601696ba0a7907a0b217ccf720b43148427ccf64343e7",
+      "apk": "https://github.com/giangchau95/drive_assist-ota/releases/download/apps/microg-7.6.2.apk",
+      "format": "apk",
+      "icon": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/apps/icons/app.revanced.android.gms.png"
     }
   ]
 }
