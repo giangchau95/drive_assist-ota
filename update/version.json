@@ -1,8 +1,8 @@
 {
-  "versionCode": 29958753,
-  "versionName": "1.8.32-29958753",
+  "versionCode": 29958763,
+  "versionName": "1.8.33-29958763",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29958289,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Performance: smoother scrolling in Settings (clock previews drawn once), glass cards are now clear glass only (frosted style removed), lighter text shadows, Neon clock face removed, less frequent background GPS. Removed picking a wallpaper from the car or USB."
+  "changelog": "Minimal (Tinh Tế) Home: the clock now sits straight on the wallpaper (no card) with date, lunar date, a weather detail row (temperature, high/low, humidity, rain, UV, wind) and the next hours. Minimal always uses the Showcase layout; the layout option is gone."
 }
