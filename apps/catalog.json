@@ -13,6 +13,19 @@
       "apk": "https://github.com/giangchau95/drive_assist-ota/releases/download/apps/vietmap-live-3.4.5.xapk",
       "icon": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/apps/icons/vn.vietmap.live.png",
       "format": "xapk"
+    },
+    {
+      "package": "com.waze",
+      "name": "Waze",
+      "description": "Navigation with live traffic and community alerts",
+      "versionName": "4.91.0.2",
+      "versionCode": 1022845,
+      "size": 88677990,
+      "sha256": "b9bada54b5503a61dd3e02271bb653d561747a1e8f0b6811793a559250925ccd",
+      "certSha256": "4305d945e2a61cd6e36e81ceb8bc64ac083112a18e45e5e550feabd5b7f48f8a",
+      "apk": "https://github.com/giangchau95/drive_assist-ota/releases/download/apps/Waze_Mod_6.0.apk",
+      "format": "apk",
+      "icon": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/apps/icons/com.waze.png"
     }
   ]
 }
