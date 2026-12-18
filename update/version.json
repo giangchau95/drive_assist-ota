@@ -1,8 +1,8 @@
 {
-  "versionCode": 29959657,
-  "versionName": "1.8.38-29959657",
+  "versionCode": 29960129,
+  "versionName": "1.8.39-29960129",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Floating battery bubble: hidden while Drive Assist is open (Tinh Tế shows its battery chip as before) and shows when you switch to another app; stays exactly where you drop it, always inside the screen and above the dock (snap option removed)."
+  "changelog": "Runs steadier in the background: restarts its services as soon as the head unit wakes, and saves the open trip and charging session before the head unit powers off. Home and the floating bubble now share one car reader (less polling); the bubble stops reading while hidden."
 }
