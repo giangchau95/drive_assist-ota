@@ -1,8 +1,10 @@
 {
-  "versionCode": 29960129,
-  "versionName": "1.8.39-29960129",
+  "versionCode": 29960151,
+  "versionName": "1.8.40-29960151",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Runs steadier in the background: restarts its services as soon as the head unit wakes, and saves the open trip and charging session before the head unit powers off. Home and the floating bubble now share one car reader (less polling); the bubble stops reading while hidden."
+  "changelog": "Safer updates: before installing, the app now checks the downloaded file (checksum, package, version, signature), and reports clear causes (no Wi-Fi, wrong clock, server busy, file not published, no space). Lighter reading of the car: door, battery and temperature values come from car events when available; volume and 12V readers are shared. Update tab shows the head-unit power signals and raw readings of Central's vehicle ids; the speed shown now follows the cluster value when the car reports it.",
+  "apkSha256": "ee53ef15457a8aea487aeab1b8671c10cbd38af946f6caf107608538cd695f35",
+  "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
