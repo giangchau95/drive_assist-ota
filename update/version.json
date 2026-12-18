@@ -1,8 +1,8 @@
 {
-  "versionCode": 29959344,
-  "versionName": "1.8.34-29959344",
+  "versionCode": 29959541,
+  "versionName": "1.8.35-29959541",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29958289,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Apps card: an app removed from the car no longer stays on the card, and every pinned app can be unpinned in Edit. Minimal (Tinh Tế) Home: clock and weather moved to the right; the left side keeps only the Apps card at the bottom."
+  "changelog": "Test: floating battery bubble (battery % + range) that stays over other apps, CarPlay included. Turn it on in Settings > Floating battery bubble; drag to move, tap to open Drive Assist."
 }
