@@ -1,8 +1,8 @@
 {
-  "versionCode": 29959541,
-  "versionName": "1.8.35-29959541",
+  "versionCode": 29959593,
+  "versionName": "1.8.36-29959593",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-  "helperVersionCode": 29958289,
+  "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Test: floating battery bubble (battery % + range) that stays over other apps, CarPlay included. Turn it on in Settings > Floating battery bubble; drag to move, tap to open Drive Assist."
+  "changelog": "Floating battery bubble: the car has no permission page for it, so ModeHelper now grants the permission. Update ModeHelper too, then turn the bubble on in Settings."
 }
