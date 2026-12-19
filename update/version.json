@@ -1,10 +1,10 @@
 {
-  "versionCode": 29960151,
-  "versionName": "1.8.40-29960151",
+  "versionCode": 29960731,
+  "versionName": "1.8.41-29960731",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Safer updates: before installing, the app now checks the downloaded file (checksum, package, version, signature), and reports clear causes (no Wi-Fi, wrong clock, server busy, file not published, no space). Lighter reading of the car: door, battery and temperature values come from car events when available; volume and 12V readers are shared. Update tab shows the head-unit power signals and raw readings of Central's vehicle ids; the speed shown now follows the cluster value when the car reports it.",
-  "apkSha256": "ee53ef15457a8aea487aeab1b8671c10cbd38af946f6caf107608538cd695f35",
+  "changelog": "The floating bubble now shows when you open another app from the Apps card (it follows whether Drive Assist is really in front). The Update tab has a new 'Smoothness per tab' card with frame timing, to find which tab is not smooth.",
+  "apkSha256": "b28f57c2e9534f8acc1661b7d78886540d8c54fc5761ba3575435b35ee0b7411",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
