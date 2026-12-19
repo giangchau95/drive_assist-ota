@@ -26,18 +26,6 @@
       "apk": "https://github.com/giangchau95/drive_assist-ota/releases/download/apps/Waze_Mod_6.0.apk",
       "format": "apk",
       "icon": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/apps/icons/com.waze.png"
-    },
-    {
-      "package": "com.geely.drivemem",
-      "name": "Drive Assist (backup update)",
-      "description": "Backup way to update Drive Assist itself if Update now fails. Remove after use.",
-      "versionName": "1.8.42-29961149",
-      "versionCode": 29961149,
-      "size": 3924171,
-      "sha256": "da78d451fc9871565b3483ffbd8502754fc0ea1699876eddf0c359e4ba94970c",
-      "certSha256": "78a087099b8f81090f01b871e380eaab495f93a0f53546f1e843da70bc1c64d0",
-      "apk": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-      "format": "apk"
     }
   ]
 }
