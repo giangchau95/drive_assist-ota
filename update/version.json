@@ -1,10 +1,10 @@
 {
-  "versionCode": 29960731,
-  "versionName": "1.8.41-29960731",
+  "versionCode": 29961149,
+  "versionName": "1.8.42-29961149",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "The floating bubble now shows when you open another app from the Apps card (it follows whether Drive Assist is really in front). The Update tab has a new 'Smoothness per tab' card with frame timing, to find which tab is not smooth.",
-  "apkSha256": "b28f57c2e9534f8acc1661b7d78886540d8c54fc5761ba3575435b35ee0b7411",
+  "changelog": "Fixes the update check that wrongly refused valid updates in 1.8.40/1.8.41. Also includes: floating bubble shows when another app is opened from the Apps card, and a 'Smoothness per tab' card on the Update tab.",
+  "apkSha256": "da78d451fc9871565b3483ffbd8502754fc0ea1699876eddf0c359e4ba94970c",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
