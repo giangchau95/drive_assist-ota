@@ -1,10 +1,10 @@
 {
-  "versionCode": 29961149,
-  "versionName": "1.8.42-29961149",
+  "versionCode": 29961172,
+  "versionName": "1.8.43-29961172",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Fixes the update check that wrongly refused valid updates in 1.8.40/1.8.41. Also includes: floating bubble shows when another app is opened from the Apps card, and a 'Smoothness per tab' card on the Update tab.",
-  "apkSha256": "da78d451fc9871565b3483ffbd8502754fc0ea1699876eddf0c359e4ba94970c",
+  "changelog": "Tinh Te layout: battery chip and mode switch moved left, shorter Apps card. Clock-face previews are static. Legend moved into a ? tooltip. 12V chip turns red only when low for over a minute. Lighter wallpaper drawing. More detailed smoothness stats.",
+  "apkSha256": "ae530f975f724273435a73dff7c38bfa16e2d8d15d7a6831c0f4ff1a4709a6f4",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
