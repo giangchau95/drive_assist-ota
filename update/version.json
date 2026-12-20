@@ -1,10 +1,10 @@
 {
-  "versionCode": 29961182,
-  "versionName": "1.8.44-29961182",
+  "versionCode": 29962283,
+  "versionName": "1.8.45-29962283",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Tinh Te: the Apps card is slightly taller so app names are no longer clipped.",
-  "apkSha256": "6581a2264f99dcd95e2d158aeb75d340a7892dbed7bf0816c0a1d7e7b65df594",
+  "changelog": "Lighter Settings tab: clock faces are a simple list with one still preview, only the first 6 colour palettes are offered, wallpaper and glass settings are hidden for now.",
+  "apkSha256": "c9b1be0ae2dc22ab9c0a384957bc462e3cfedb071fcaedf4e57134df3079cbb8",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
