@@ -1,10 +1,10 @@
 {
-  "versionCode": 29963805,
-  "versionName": "1.8.49-29963805",
+  "versionCode": 29963822,
+  "versionName": "1.8.50-29963822",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Tinh Te view now shows a fixed living-room wallpaper (bundled, no download); the Full view and other tabs keep the flat background.",
-  "apkSha256": "99d375d08e19c39c3835d0e83c615df87c87e47b05ce3a1c56cfeca75f583588",
+  "changelog": "Home no longer recomputes its summary every 30 seconds: not at all in the Tinh Te view, once a minute while driving and rarely when parked.",
+  "apkSha256": "278f8a18ed2050bbea79121cabb9552d9aa5395b5122e6d0ae9a769c6292e66b",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
