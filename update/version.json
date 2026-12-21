@@ -1,10 +1,10 @@
 {
-  "versionCode": 29963822,
-  "versionName": "1.8.50-29963822",
+  "versionCode": 29964387,
+  "versionName": "1.8.51-29964387",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Home no longer recomputes its summary every 30 seconds: not at all in the Tinh Te view, once a minute while driving and rarely when parked.",
-  "apkSha256": "278f8a18ed2050bbea79121cabb9552d9aa5395b5122e6d0ae9a769c6292e66b",
+  "changelog": "Two modes only, Full and Lite (switch in Settings, the app remembers the last one). Full: hide or show each Home card from Arrange, tabs on/off in Settings. Lite: one driving screen with apps dock; statistics keep recording. Settings in three columns; floating bubble works in both modes.",
+  "apkSha256": "482101bb99fb5d397f2aab81f0bec386671724e6d3c41631026412ef7b5c7ce3",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
