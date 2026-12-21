@@ -1,10 +1,10 @@
 {
-  "versionCode": 29964387,
-  "versionName": "1.8.51-29964387",
+  "versionCode": 29964393,
+  "versionName": "1.8.52-29964393",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Two modes only, Full and Lite (switch in Settings, the app remembers the last one). Full: hide or show each Home card from Arrange, tabs on/off in Settings. Lite: one driving screen with apps dock; statistics keep recording. Settings in three columns; floating bubble works in both modes.",
-  "apkSha256": "482101bb99fb5d397f2aab81f0bec386671724e6d3c41631026412ef7b5c7ce3",
+  "changelog": "Lite apps dock: icons no longer zoom when tapped; a fixed + button adds apps (no long-press needed).",
+  "apkSha256": "7a6d6bf946bf7c00644d5d0811ae833ba9ecf0338dd0b2005afebbd0a5b0b064",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
