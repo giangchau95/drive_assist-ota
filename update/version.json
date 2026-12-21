@@ -1,10 +1,10 @@
 {
-  "versionCode": 29962616,
-  "versionName": "1.8.46-29962616",
+  "versionCode": 29963656,
+  "versionName": "1.8.47-29963656",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Smoother Settings tab: system calls for the Home-screen and bubble cards no longer run on the main thread.",
-  "apkSha256": "430c3cbea9b809a236eb74f137d93fe337401bdc60c7567adafa8ea7dbf0e218",
+  "changelog": "The floating-bubble hint is now behind a ? tooltip so the card is shorter. Small Settings cleanup.",
+  "apkSha256": "bbc58747a8b173c2b56b376d093431bb56711525d826c8479a854a1ee291a0a2",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
