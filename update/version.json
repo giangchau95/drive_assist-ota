@@ -1,10 +1,10 @@
 {
-  "versionCode": 29963656,
-  "versionName": "1.8.47-29963656",
+  "versionCode": 29963767,
+  "versionName": "1.8.48-29963767",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "The floating-bubble hint is now behind a ? tooltip so the card is shorter. Small Settings cleanup.",
-  "apkSha256": "bbc58747a8b173c2b56b376d093431bb56711525d826c8479a854a1ee291a0a2",
+  "changelog": "Removed the temporary smoothness and head-unit measurement cards from the Update tab; the app no longer collects frame statistics.",
+  "apkSha256": "ac69464b410e999bf8afd29532b79300b364b1f286669121aee82d267cec8b09",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
