@@ -1,10 +1,10 @@
 {
-  "versionCode": 29965661,
-  "versionName": "1.8.57-29965661",
+  "versionCode": 29965672,
+  "versionName": "1.8.58-29965672",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "New look: Full with one car card, four number tiles and a labelled side rail; Lite over your wallpaper with bigger weather and a charging card. All tabs restyled. Smoother Home. Clock faces LED, tear-off calendar, radar and battery arc removed.",
-  "apkSha256": "34b0eb1c034e45ed41687df762377e22e40ae598a9a48e2a53b70751c6dd2eae",
+  "changelog": "Lite Home is lighter to draw and has no bright band under the status bar any more. Software update has a back key to Settings.",
+  "apkSha256": "bc825a4910d71c4180f0dfdc70c1910e8d11099fd6e8fee35c6700c202e14edb",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
