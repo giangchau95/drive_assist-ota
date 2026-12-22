@@ -1,16 +1,16 @@
 {
-  "versionCode": 29965830,
-  "versionName": "1.8.59-29965830",
+  "versionCode": 29965853,
+  "versionName": "1.8.59-29965853",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "New look for Full, Lite and every tab. Software update can take you back to the stable version (1.8.58) and keeps your data. Daily: picking a bar no longer moves the chart.",
-  "apkSha256": "3ec59a9c22402c1fa5b76ae1e30b01a3ffd23c7efab48b239704c54e471a72a4",
+  "changelog": "1.8.59 is now the stable version. Same app as before: new look for Full, Lite and every tab, and a way back to the stable version in Software update.",
+  "apkSha256": "d6b8f58988f6b581b4103192fd9e9595a25a3f2ee6f16714c5a3f0f791dbd0d3",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258",
   "stable": {
-    "versionCode": 29965831,
-    "versionName": "1.8.58-29965831",
-    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
-    "apkSha256": "b19d848ec1669000e22812db6e5b6387eb4c90da1da4592ebce6a652c870039d"
+    "versionCode": 29965853,
+    "versionName": "1.8.59-29965853",
+    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
+    "apkSha256": "d6b8f58988f6b581b4103192fd9e9595a25a3f2ee6f16714c5a3f0f791dbd0d3"
   }
 }
