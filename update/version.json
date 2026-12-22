@@ -1,16 +1,16 @@
 {
-  "versionCode": 29965853,
-  "versionName": "1.8.59-29965853",
+  "versionCode": 29965879,
+  "versionName": "1.8.60-29965879",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "1.8.59 is now the stable version. Same app as before: new look for Full, Lite and every tab, and a way back to the stable version in Software update.",
-  "apkSha256": "d6b8f58988f6b581b4103192fd9e9595a25a3f2ee6f16714c5a3f0f791dbd0d3",
+  "changelog": "Lighter while driving and charging: the bubble redraws only when its numbers change, the charging bar needs less work, the volume is asked for less often, and the Lite picture uses half the memory. 1.8.60 is now the stable version.",
+  "apkSha256": "4c2f59ee9e4488af36d3db6922d9c1ae621f97e2b97f4bd5fffd57b3ca81dd0b",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258",
   "stable": {
-    "versionCode": 29965853,
-    "versionName": "1.8.59-29965853",
+    "versionCode": 29965879,
+    "versionName": "1.8.60-29965879",
     "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-    "apkSha256": "d6b8f58988f6b581b4103192fd9e9595a25a3f2ee6f16714c5a3f0f791dbd0d3"
+    "apkSha256": "4c2f59ee9e4488af36d3db6922d9c1ae621f97e2b97f4bd5fffd57b3ca81dd0b"
   }
 }
