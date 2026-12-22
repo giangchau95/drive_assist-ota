@@ -1,10 +1,10 @@
 {
-  "versionCode": 29964393,
-  "versionName": "1.8.52-29964393",
+  "versionCode": 29965552,
+  "versionName": "1.8.53-29965552",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29959600,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Lite apps dock: icons no longer zoom when tapped; a fixed + button adds apps (no long-press needed).",
-  "apkSha256": "7a6d6bf946bf7c00644d5d0811ae833ba9ecf0338dd0b2005afebbd0a5b0b064",
+  "changelog": "Daily statistics no longer miss the last trip of the day; trips and charges end at the right time after a power loss; less background work and smoother start-up.",
+  "apkSha256": "e52f5e41e4e0f0769b30e0bb8e3b0f6a666967a1879e4db7bbca4f82670d3b86",
   "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258"
 }
