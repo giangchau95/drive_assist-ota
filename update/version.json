@@ -1,16 +1,16 @@
 {
-  "versionCode": 29975462,
-  "versionName": "1.8.62-29975462",
+  "versionCode": 29975496,
+  "versionName": "1.8.63-29975496",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Lite có thẻ nhạc CarPlay: tên bài hát và các nút lùi, phát/dừng, tiếp. Bỏ mục kiểm tra Nhạc đang phát trong Cài đặt.",
-  "apkSha256": "1d63ae79bbba3c0fb0cf3827aae7a9a9f8d12eadc9c00241ec92f740782b8253",
+  "changelog": "Lite: thẻ nhạc CarPlay mới ở giữa màn hình, dừng nhạc không còn mất thẻ. Hàng ứng dụng luôn canh giữa, icon CarPlay cùng kiểu với các icon khác.",
+  "apkSha256": "ede95cb624906722859c844dadaf5c246701348a0c943aff011c85e593ef205c",
   "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29975463,
-    "versionName": "1.8.60-29975463",
+    "versionCode": 29975497,
+    "versionName": "1.8.60-29975497",
     "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
-    "apkSha256": "1da50ec05d46f73e4f637e670de555d2bce94ace21364b6ddabd71df7a660d0e"
+    "apkSha256": "e1450021ff4e977c94ea0558d1ad3b9c534024883061cd36ae0662399ea3086a"
   }
 }
