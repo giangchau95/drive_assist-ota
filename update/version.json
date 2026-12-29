@@ -1,16 +1,16 @@
 {
-  "versionCode": 29965879,
-  "versionName": "1.8.60-29965879",
+  "versionCode": 29975308,
+  "versionName": "1.8.61-29975308",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-  "helperVersionCode": 29959600,
+  "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Lighter while driving and charging: the bubble redraws only when its numbers change, the charging bar needs less work, the volume is asked for less often, and the Lite picture uses half the memory. 1.8.60 is now the stable version.",
-  "apkSha256": "4c2f59ee9e4488af36d3db6922d9c1ae621f97e2b97f4bd5fffd57b3ca81dd0b",
-  "helperSha256": "6fac82acdb66123bb49608e5bba3c26d77825c7297d12422854ba86c5fc50258",
+  "changelog": "New in Settings: Now playing > Check. It shows what the car shares of the music playing in CarPlay (song, artist, cover, keys). It needs the new ModeHelper, so update both.",
+  "apkSha256": "7f2c0fd236056570cd3cded9bb12c88cec70cf1e9766c26b740e22a8d03ea4d4",
+  "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29965879,
-    "versionName": "1.8.60-29965879",
-    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-    "apkSha256": "4c2f59ee9e4488af36d3db6922d9c1ae621f97e2b97f4bd5fffd57b3ca81dd0b"
+    "versionCode": 29975309,
+    "versionName": "1.8.60-29975309",
+    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
+    "apkSha256": "774a5aa137261ae7a978620dd6e390e1fcb837b863f5ecab8b3820a09e27d32c"
   }
 }
