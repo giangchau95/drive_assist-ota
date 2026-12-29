@@ -1,16 +1,16 @@
 {
-  "versionCode": 29975308,
-  "versionName": "1.8.61-29975308",
+  "versionCode": 29975462,
+  "versionName": "1.8.62-29975462",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "New in Settings: Now playing > Check. It shows what the car shares of the music playing in CarPlay (song, artist, cover, keys). It needs the new ModeHelper, so update both.",
-  "apkSha256": "7f2c0fd236056570cd3cded9bb12c88cec70cf1e9766c26b740e22a8d03ea4d4",
+  "changelog": "Lite có thẻ nhạc CarPlay: tên bài hát và các nút lùi, phát/dừng, tiếp. Bỏ mục kiểm tra Nhạc đang phát trong Cài đặt.",
+  "apkSha256": "1d63ae79bbba3c0fb0cf3827aae7a9a9f8d12eadc9c00241ec92f740782b8253",
   "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29975309,
-    "versionName": "1.8.60-29975309",
+    "versionCode": 29975463,
+    "versionName": "1.8.60-29975463",
     "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
-    "apkSha256": "774a5aa137261ae7a978620dd6e390e1fcb837b863f5ecab8b3820a09e27d32c"
+    "apkSha256": "1da50ec05d46f73e4f637e670de555d2bce94ace21364b6ddabd71df7a660d0e"
   }
 }
