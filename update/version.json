@@ -1,16 +1,16 @@
 {
-  "versionCode": 29976765,
-  "versionName": "1.8.65-29976765",
+  "versionCode": 29977240,
+  "versionName": "1.8.66-29977240",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "App chạy mượt hơn: tự biên dịch cho xe sau khi cập nhật (có tác dụng từ lần mở sau), đổi tab nhẹ hơn, ảnh xe không còn làm đứng màn hình.",
-  "apkSha256": "42cb6882f71147283da4a26b8453c0d3e47f75b2dda6f79ae364ff39272989b3",
+  "changelog": "App tự mở lại sau khi cập nhật (nếu đang hiện trên màn hình). Khi app biên dịch xong sẽ có popup để khởi động lại ứng dụng. Nút \"Mở lại app\" hoạt động chắc chắn hơn.",
+  "apkSha256": "b2338455a409975a304b2d3fc3400ca9b3dc7535f08e7e79a604dcfd466d6022",
   "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29976766,
-    "versionName": "1.8.60-29976766",
-    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
-    "apkSha256": "4de6f754fcc09e5d03b06016038b39a5db97251b2157089c1f9cf1c6c43f4ff3"
+    "versionCode": 29977240,
+    "versionName": "1.8.66-29977240",
+    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
+    "apkSha256": "b2338455a409975a304b2d3fc3400ca9b3dc7535f08e7e79a604dcfd466d6022"
   }
 }
