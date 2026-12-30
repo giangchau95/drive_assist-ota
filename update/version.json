@@ -1,16 +1,16 @@
 {
-  "versionCode": 29976730,
-  "versionName": "1.8.64-29976730",
+  "versionCode": 29976765,
+  "versionName": "1.8.65-29976765",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Cài đặt có trang \"Đo hiệu năng\": bấm đo, dùng app như bình thường, rồi đóng gói và gửi báo cáo để tìm chỗ gây chậm. Bộ đo tắt khi không dùng.",
-  "apkSha256": "e5304abe4d874f68e1bf8d342386e19a6db6fda5afe5bf650342959ae5c07bd0",
+  "changelog": "App chạy mượt hơn: tự biên dịch cho xe sau khi cập nhật (có tác dụng từ lần mở sau), đổi tab nhẹ hơn, ảnh xe không còn làm đứng màn hình.",
+  "apkSha256": "42cb6882f71147283da4a26b8453c0d3e47f75b2dda6f79ae364ff39272989b3",
   "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29976731,
-    "versionName": "1.8.60-29976731",
+    "versionCode": 29976766,
+    "versionName": "1.8.60-29976766",
     "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
-    "apkSha256": "8079a804b6dd351ec9f5ef5ced237bb7fecbf11f569d5b9dec410f8b5f504063"
+    "apkSha256": "4de6f754fcc09e5d03b06016038b39a5db97251b2157089c1f9cf1c6c43f4ff3"
   }
 }
