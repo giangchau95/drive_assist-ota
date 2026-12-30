@@ -1,16 +1,16 @@
 {
-  "versionCode": 29975496,
-  "versionName": "1.8.63-29975496",
+  "versionCode": 29976730,
+  "versionName": "1.8.64-29976730",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "Lite: thẻ nhạc CarPlay mới ở giữa màn hình, dừng nhạc không còn mất thẻ. Hàng ứng dụng luôn canh giữa, icon CarPlay cùng kiểu với các icon khác.",
-  "apkSha256": "ede95cb624906722859c844dadaf5c246701348a0c943aff011c85e593ef205c",
+  "changelog": "Cài đặt có trang \"Đo hiệu năng\": bấm đo, dùng app như bình thường, rồi đóng gói và gửi báo cáo để tìm chỗ gây chậm. Bộ đo tắt khi không dùng.",
+  "apkSha256": "e5304abe4d874f68e1bf8d342386e19a6db6fda5afe5bf650342959ae5c07bd0",
   "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29975497,
-    "versionName": "1.8.60-29975497",
+    "versionCode": 29976731,
+    "versionName": "1.8.60-29976731",
     "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
-    "apkSha256": "e1450021ff4e977c94ea0558d1ad3b9c534024883061cd36ae0662399ea3086a"
+    "apkSha256": "8079a804b6dd351ec9f5ef5ced237bb7fecbf11f569d5b9dec410f8b5f504063"
   }
 }
