@@ -1,16 +1,16 @@
 {
-  "versionCode": 29977240,
-  "versionName": "1.8.66-29977240",
+  "versionCode": 29978327,
+  "versionName": "1.8.67-29978327",
   "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
   "helperVersionCode": 29975302,
   "helperUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/install/modehelper_lite.apk",
-  "changelog": "App tự mở lại sau khi cập nhật (nếu đang hiện trên màn hình). Khi app biên dịch xong sẽ có popup để khởi động lại ứng dụng. Nút \"Mở lại app\" hoạt động chắc chắn hơn.",
-  "apkSha256": "b2338455a409975a304b2d3fc3400ca9b3dc7535f08e7e79a604dcfd466d6022",
+  "changelog": "Chữ xám ở Lite dễ đọc hơn trên ảnh nền. Tên bài hát dài chỉ chạy một vòng rồi đứng yên. Vùng bấm rộng hơn trong Cài đặt và khi sắp xếp Trang chủ. Thời tiết và số liệu ở tab Ngày sáng lên khi nhấn.",
+  "apkSha256": "ec41029f96ceb4af65c70162a49df805273ec86178ecb093d38600b87f69e5c7",
   "helperSha256": "b24a65166adaca9d38981d38a89ed5d87974994948240a0a05a329d4ffd44df3",
   "stable": {
-    "versionCode": 29977240,
-    "versionName": "1.8.66-29977240",
-    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist.apk",
-    "apkSha256": "b2338455a409975a304b2d3fc3400ca9b3dc7535f08e7e79a604dcfd466d6022"
+    "versionCode": 29978328,
+    "versionName": "1.8.66-29978328",
+    "apkUrl": "https://raw.githubusercontent.com/giangchau95/drive_assist-ota/master/update/drive_assist_stable.apk",
+    "apkSha256": "46f2f0f9b1b349eaf95c5d6f2fa4f9ea325f31665baf4eff7bfd3bdfe30b570d"
   }
 }
